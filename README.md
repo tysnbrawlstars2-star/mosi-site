@@ -28,4 +28,8 @@ To get a different ending, rename your fork in **Settings > General**. To get ne
 
 ## Licenses
 
-The site includes modified (renamed and minified) copies of Scramjet, bare-mux and libcurl-transport by Mercury Workshop. Their license texts are in [`licenses`](licenses), and the original source is at https://github.com/MercuryWorkshop.
+The site includes modified copies of these projects. Their license texts are in [`licenses`](licenses).
+
+- Dynamo by Astrine: https://github.com/astrine-works/dynamo
+- Scramjet, bare-mux and libcurl-transport by Mercury Workshop: https://github.com/MercuryWorkshop
+- libcurl.js by ading2210: https://github.com/ading2210/libcurl.js
